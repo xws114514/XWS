@@ -1,0 +1,150 @@
+# 注意这里的名字必须带 XWS_ 前缀！
+XWS_WZDZJ:
+  title: "&#00ffe5物质对撞机"
+  slots:
+    0-8:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+
+    12:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+    13:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+    14:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+
+    21:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+    22:
+      name: "&e运行进度"
+      material: CLOCK
+      progressbar: true
+    23:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+
+    30:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+    31:
+      name: "左输入右输出"
+      material: BLUE_STAINED_GLASS_PANE
+    32:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+
+    39-41:
+      name: " "
+      material: GRAY_STAINED_GLASS_PANE
+    45-53:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+
+XWS_WJYYB1:
+  title: "&#00ffe5无尽原油泵&#9e9e9e(&#fff000I&#9e9e9e)"
+  slots:
+    0-8:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+
+    9-18:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    21:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    22:
+      name: "&e正在抽取原油..."
+      material: CLOCK
+      progressbar: true
+    23:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    26-35:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    36-44:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+XWS_WJYYB2:
+  title: "&#00ffe5无尽原油泵&#9e9e9e(&#f00000II&#9e9e9e)"
+  slots:
+    0-8:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+
+    9-18:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    21:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    22:
+      name: "&e正在抽取原油..."
+      material: CLOCK
+      progressbar: true
+    23:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    26-35:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    36-44:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+XWS_DLBJ1:
+  title: "&#00ffe5无尽铁傀儡机&#9e9e9e(&#fff000I&#9e9e9e)"
+  slots:
+    0-8:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+
+    9-18:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    21:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    22:
+      name: "&e正在产出..."
+      material: CLOCK
+      progressbar: true
+    23:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    26-35:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    36-44:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+XWS_DLBJ2:
+  title: "&#00ffe5无尽铁傀儡机&#9e9e9e(&#f00000II&#9e9e9e)"
+  slots:
+    0-8:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE
+
+    9-18:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    21:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    22:
+      name: "&e正在产出..."
+      material: CLOCK
+      progressbar: true
+    23:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    26-35:
+      name: " "
+      material: BLUE_STAINED_GLASS_PANE
+    36-44:
+      name: " "
+      material: BLACK_STAINED_GLASS_PANE

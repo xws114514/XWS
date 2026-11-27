@@ -1,0 +1,25 @@
+xws_kj:
+  type: nested
+  item:
+    name: "&c&l响&r&6&o尾&r&9&n蛇&r&#00ff08&n科&r&#00ffe5&l&o技"
+    material: DRAGON_EGG
+
+xph_fl:
+  type: sub
+  parent: xws_kj
+  item:
+    name: "&c破坏"
+    material: NETHERITE_PICKAXE
+
+cl_fl:
+  type: sub
+  parent: xws_kj
+  item:
+    name: "&#e100ff材料"
+    material: AMETHYST_SHARD
+jq_fl:
+  type: sub
+  parent: xws_kj
+  item:
+    name: "&f机器"
+    material: REDSTONE_LAMP

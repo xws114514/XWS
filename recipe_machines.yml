@@ -1,0 +1,264 @@
+WZDZJ:
+  item_group: jq_fl
+  item:
+    name: "&#00ffe5物质对撞机"
+    material: TINTED_GLASS # 原版遮光玻璃
+    lore:
+      - "&7将基础物质放入左侧双列槽位"
+      - "&7通过量子对撞产生新物质"
+      - "&8&o耗电:&c⚡10000 J"
+      - "&8&o时间:&c1s"
+
+  # ===== 制作机器本身的配方 =====
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: LOGITECH_SOLAR_REACTOR_FRAME,amount: 1 }
+    2: { material_type: slimefun,material: MOMOTECH_ENERGY_INGOT,amount: 1 }
+    3: { material_type: slimefun,material: LOGITECH_SOLAR_REACTOR_FRAME,amount: 1 }
+    4: { material_type: slimefun,material: MOMOTECH_ENERGY_QUANTUM,amount: 1 }
+    5: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+    6: { material_type: slimefun,material: MOMOTECH_ENERGY_QUANTUM,amount: 1 }
+    7: { material_type: slimefun,material: LOGITECH_SOLAR_REACTOR_FRAME,amount: 1 }
+    8: { material_type: slimefun,material: MOMOTECH_SHINE_AND_DARK_INGOT,amount: 1 }
+    9: { material_type: slimefun,material: LOGITECH_SOLAR_REACTOR_FRAME,amount: 1 }
+
+  # ===== 机器运行参数 (官方标准) =====
+  capacity: 30000         # 电量上限
+  input: [9,10,11,18,19,20,27,28,29,36,37,38]
+  output: [15,16,17,24,25,26,33,34,35,42,43,44]
+  energyPerCraft: 10000   # 耗电
+  speed: 1                # 速度(秒)
+
+  # ===== 机器内部加工配方 =====
+  recipes:
+    recipe_1:
+      seconds: 1
+      input:
+        1: { material_type: slimefun,material: MOMOTECH_ENERGY_QUANTUM,amount: 4 }
+        2: { material_type: slimefun,material: MOMOTECH_FOREVER_,amount: 1 }
+        3: { material_type: slimefun,material: LOGITECH_STAR_GOLD,amount: 2 }
+      output:
+        1: { material_type: slimefun,material: LOGITECH_PDCECDMD,amount: 1 }
+    
+    recipe_2:
+      seconds: 1
+      input:
+        1: { material_type: slimefun,material: MOMOTECH_ENERGY_QUANTUM,amount: 4 }
+        2: { material_type: slimefun,material: MOMOTECH_FOREVER_,amount: 1 }
+        3: { material_type: slimefun,material: LOGITECH_DIMENSIONAL_SHARD,amount: 2 }
+      output:
+        1: { material_type: slimefun,material: LOGITECH_HGTLPBBI,amount: 1 }
+WJYYB1:
+  item_group: jq_fl
+  item:
+    name: "&#00ffe5无尽原油泵&#9e9e9e(&#fff000I&#9e9e9e)"
+    material_type: skull_url
+    material: http://textures.minecraft.net/texture/afe1a040a425e31a46d4f9a9b9806fa2f0c47ee84711cc1932fd8ab32b2d038
+    lore:
+      - "&7初步蕴含无尽的力量"
+      - "&7可以产出无尽的原油,虽然有些慢"
+      - "&8&o耗电:&c⚡1000 J"
+      - "&8&o时间:&c35s"
+  # ===== 制作机器本身的配方 =====
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    2: { material_type: slimefun,material: MOMOTECH_FOREVER_,amount: 1 }
+    3: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    4: { material_type: slimefun,material: LOGITECH_DIMENSIONAL_SINGULARITY,amount: 1 }
+    5: { material_type: slimefun,material: OIL_PUMP,amount: 1 }
+    6: { material_type: slimefun,material: LOGITECH_DIMENSIONAL_SINGULARITY,amount: 1 }
+    7: { material_type: slimefun,material: VOID_CAPACITOR,amount: 1 }
+    8: { material_type: slimefun,material: XWS_HUNDUNLIANGZI,amount: 1 }
+    9: { material_type: slimefun,material: VOID_CAPACITOR,amount: 1 }
+
+  # ===== 机器运行参数 (官方标准) =====
+  capacity: 30000         # 电量上限
+  input: [19,20]
+  output: [24,25]
+  energyPerCraft: 1000   # 耗电
+  speed-in-seconds: 35   # 速度(s)
+
+  # ===== 机器内部加工配方 =====
+  recipes:
+    recipe_1:
+      seconds: 35
+      input:
+        1: { material_type: VANILLA,material: BUCKET,amount: 1 }
+      output:
+        1: { material_type: slimefun,material: BUCKET_OF_OIL,amount: 1 }
+WJYYB2:
+  item_group: jq_fl
+  item:
+    name: "&#00ffe5无尽原油泵&#9e9e9e(&#f00000II&#9e9e9e)"
+    material_type: skull_url
+    material: http://textures.minecraft.net/texture/afe1a040a425e31a46d4f9a9b9806fa2f0c47ee84711cc1932fd8ab32b2d038
+    lore:
+      - "&7蕴含无尽的力量"
+      - "&7能凭空产出原油"
+      - "&8&o耗电:&c⚡7000 J"
+      - "&8&o时间:&c1s"
+  # ===== 制作机器本身的配方 =====
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+    2: { material_type: slimefun,material: VOID_INGOT,amount: 1 }
+    3: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+    4: { material_type: slimefun,material: MOMOTECH_ENERGY_INGOT,amount: 1 }
+    5: { material_type: slimefun,material: XWS_WJYYB1,amount: 1 }
+    6: { material_type: slimefun,material: MOMOTECH_ENERGY_INGOT,amount: 1 }
+    7: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+    8: { material_type: slimefun,material: INFINITY_SINGULARITY,amount: 1 }
+    9: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+
+  # ===== 机器运行参数 (官方标准) =====
+  capacity: 30000         # 电量上限
+  input: [19,20]
+  output: [24,25]
+  energyPerCraft: 7000   # 耗电
+  speed-in-seconds: 1   # 速度(s)
+
+  # ===== 机器内部加工配方 =====
+  recipes:
+    recipe_1:
+      seconds: 1
+      input:
+        1: { material_type: VANILLA,material: BUCKET,amount: 1 }
+      output:
+        1: { material_type: slimefun,material: BUCKET_OF_OIL,amount: 16 }
+DLBJ1:
+  item_group: jq_fl
+  item:
+    name: "&#00ffe5无尽铁傀儡机&#9e9e9e(&#fff000I&#9e9e9e)"
+    material: IRON_BLOCK
+    lore:
+      - "&7初步蕴含无尽的力量"
+      - "&7能只靠一点材料产出电路板"
+      - "&8&o耗电:&c⚡1000 J"
+      - "&8&o时间:&c5s"
+  # ===== 制作机器本身的配方 =====
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    2: { material_type: slimefun,material: MOMOTECH_UNCONTROLLABLE_EMPTY_,amount: 1 }
+    3: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    4: { material_type: slimefun,material: LOGITECH_DIMENSIONAL_SHARD,amount: 1 }
+    5: { material_type: slimefun,material: IRON_GOLEM_ASSEMBLER,amount: 1 }
+    6: { material_type: slimefun,material: LOGITECH_DIMENSIONAL_SHARD,amount: 1 }
+    7: { material_type: slimefun,material: MEDIUM_CAPACITOR,amount: 1 }
+    8: { material_type: slimefun,material: XWS_HUNDUNLIANGZI,amount: 1 }
+    9: { material_type: slimefun,material: MEDIUM_CAPACITOR,amount: 1 }
+
+  # ===== 机器运行参数 (官方标准) =====
+  capacity: 30000         # 电量上限
+  input: [19,20]
+  output: [24,25]
+  energyPerCraft: 1000   # 耗电
+  speed-in-seconds: 5   # 速度(s)
+
+  # ===== 机器内部加工配方 =====
+  recipes:
+    recipe_1:
+      seconds: 5
+      input:
+        1: { material_type: VANILLA,material: IRON_BLOCK,amount: 2 }
+      output:
+        1: { material_type: slimefun,material: BASIC_CIRCUIT_BOARD,amount: 1 }
+    recipe_2:
+      seconds: 5
+      input:
+        1: { material_type: slimefun,material: BASIC_CIRCUIT_BOARD,amount: 1 }
+        2: { material_type: VANILLA,material: LAPIS_BLOCK,amount: 2 }
+      output:
+        1: { material_type: slimefun,material: ADVANCED_CIRCUIT_BOARD,amount: 1 }
+DLBJ2:
+  item_group: jq_fl
+  item:
+    name: "&#00ffe5无尽铁傀儡机&#9e9e9e(&#f00000II&#9e9e9e)"
+    material: IRON_BLOCK
+    lore:
+      - "&7蕴含无尽的力量"
+      - "&7能只靠一点材料产出更多电路板"
+      - "&8&o耗电:&c⚡10000 J"
+      - "&8&o时间:&c0s"
+  # ===== 制作机器本身的配方 =====
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: REDSTONE_SINGULARITY,amount: 1 }
+    2: { material_type: slimefun,material: VOID_INGOT,amount: 1 }
+    3: { material_type: slimefun,material: MOMOTECH_FOREVER_,amount: 1 }
+    4: { material_type: slimefun,material: LAPIS_SINGULARITY,amount: 1 }
+    5: { material_type: slimefun,material: XWS_DLBJ1,amount: 1 }
+    6: { material_type: slimefun,material: IRON_SINGULARITY,amount: 1 }
+    7: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+    8: { material_type: slimefun,material: INFINITY_SINGULARITY,amount: 1 }
+    9: { material_type: slimefun,material: INFINITE_INGOT,amount: 1 }
+
+  # ===== 机器运行参数 (官方标准) =====
+  capacity: 30000         # 电量上限
+  input: [19,20]
+  output: [24,25]
+  energyPerCraft: 10000   # 耗电
+  speed-in-seconds: 0   # 速度(s)
+
+  # ===== 机器内部加工配方 =====
+  recipes:
+    recipe_1:
+      seconds: 0
+      input:
+        1: { material_type: VANILLA,material: IRON_BLOCK,amount: 1 }
+      output:
+        1: { material_type: slimefun,material: BASIC_CIRCUIT_BOARD,amount: 8 }
+    recipe_2:
+      seconds: 0
+      input:
+        1: { material_type: slimefun,material: BASIC_CIRCUIT_BOARD,amount: 1 }
+        2: { material_type: VANILLA,material: LAPIS_BLOCK,amount: 1 }
+      output:
+        1: { material_type: slimefun,material: ADVANCED_CIRCUIT_BOARD,amount: 4 }
+SWDLWJ:
+  item_group: jq_fl
+  item:
+    name: "&#0d45ff掉落物裂变机"
+    material: CAULDRON
+    lore:
+      - "&7蕴含神秘的力量"
+      - "&7可以用生物的一种掉落物加上钚裂变出另外一种掉落物"
+      - "&8&o耗电:&c⚡1000 J"
+      - "&8&o时间:&c0s"
+  # ===== 制作机器本身的配方 =====
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: LOGITECH_TRUE_,amount: 1 }
+    2: { material_type: slimefun,material: LOGITECH_LOGIGATE,amount: 32 }
+    3: { material_type: slimefun,material: LOGITECH_FALSE_,amount: 1 }
+    4: { material_type: slimefun,material: DYNATECH_VEX_GEM,amount: 1 }
+    5: { material_type: slimefun,material: LOGITECH_CONVERTOR,amount: 1 }
+    6: { material_type: slimefun,material: DYNATECH_VEX_GEM,amount: 1 }
+    7: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    8: { material_type: slimefun,material: LOGITECH_PARADOX,amount: 32 }
+    9: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+
+  # ===== 机器运行参数 (官方标准) =====
+  capacity: 30000         # 电量上限
+  input: [19,20]
+  output: [24,25]
+  energyPerCraft: 1000   # 耗电
+  speed-in-seconds: 0   # 速度(s)
+
+  # ===== 机器内部加工配方 =====
+  recipes:
+    recipe_1:
+      seconds: 0
+      input:
+        1: { material_type: VANILLA,material: GUNPOWDER,amount: 1 }
+        2: { material_type: slimefun,material: PLUTONIUM,amount: 1 }
+      output:
+        1: { material_type: VANILLA,material: GHAST_TEAR,amount: 4 }
+    recipe_2:
+      seconds: 0
+      input:
+        1: { material_type: VANILLA,material: GHAST_TEAR,amount: 1 }
+        2: { material_type: slimefun,material: PLUTONIUM,amount: 1 }
+      output:
+        1: { material_type: VANILLA,material: GUNPOWDER,amount: 4 }

@@ -1,0 +1,26 @@
+id: xwszlc114514                    # *必填，附属的唯一ID
+name: "响尾蛇科技"               # *必填，显示名称
+version: "1.0"                 # *必填，版本号
+authors: ["响尾蛇(zlc114514)"]           # *必填，作者列表
+repo: ""  # *必填，GitHub仓库地址，用于自动更新(没有也可以空)
+description: "这是响尾蛇做的附属~"     # 附属描述
+
+depends: [] # 依赖的其他RSC附属ID
+pluginDepends: # 依赖的其它插件（如保护类插件）
+  - LogiTech
+  - MomoTech
+  - InfinityExpansion
+  - MobCapturer
+  - DynaTech
+  - SlimefunWarfare
+scriptListener: "script_listener"  # 事件监听脚本名，对应scripts文件夹下的.js文件
+
+idPattern: XWS_%0          # 物品ID前缀，%0代表原物品ID
+loadStartTexts:                # 加载时后台显示的文本
+  - "[====]"
+  - "[响尾蛇科技 正在加载~]"
+  - "[====]"
+enabledTexts:                  # 加载成功时显示的文本
+  - "[====]"
+  - "[响尾蛇科技 加载好力~]"
+  - "[====]"

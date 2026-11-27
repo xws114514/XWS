@@ -1,0 +1,29 @@
+HUNDUNLIANGZI:
+  script: hundun_quantum  # ✅ 加上这一行，绑定专属脚本
+  lateInit: true
+  item_group: cl_fl
+  item:
+    name: "&#3300ff&k混&r&#00e5ff混&r&#ff0000&k沌&r&#00e5ff沌&r&#ffdd00量子"
+    material_type: skull_url
+    material: "https://textures.minecraft.net/texture/ed48750bb5ada29dff6820db6933dc62a0bf6bde727341eb7dd18453a10d6493"
+    amount: 1
+    lore:
+      - "&e&l纠&a缠&b量子和&6&o永恒&r&b之力引发的&l奇妙&r&b反应"
+      - "&8&k||||&r &d无法被量子力学解释的&4&l混沌之力 &8&k||||&r"
+  
+  placeable: false
+  glow: true 
+  radiation: VERY_HIGH
+  soulbound: true  # ✅ 添加这一行，死亡后物品不会掉落
+
+  recipe_type: ENHANCED_CRAFTING_TABLE
+  recipe:
+    1: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    2: { material_type: slimefun,material: MOMOTECH_ENERGY_QUANTUM,amount: 1 }
+    3: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    4: { material_type: slimefun,material: MOMOTECH_RANDOM_QUANTUM,amount: 1 }
+    5: { material_type: slimefun,material: MOMOTECH_FOREVER_,amount: 1 }
+    6: { material_type: slimefun,material: MOMOTECH_BOX_OF_QUANTUM,amount: 1 }
+    7: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
+    8: { material_type: slimefun,material: MOMOTECH_FOREVER_,amount: 1 }
+    9: { material_type: slimefun,material: MOMOTECH_QUANTUM1,amount: 1 }
